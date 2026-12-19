@@ -1,7 +1,7 @@
 Summary:   Real-time audio effects processor
 Name:      ExEf
 Version:   1.70
-Release:   10
+Release:   11
 Source0:   %{name}.tar.bz2
 Source1:   robots.tar.bz2
 Source2:   %{name}16.png.bz2
@@ -22,7 +22,7 @@ other instruments. It can run both in X Window System and command line.
 %prep
 %setup -T -b 0 -qn %{name}-V116
 %setup -T -D -a 1 -qn %{name}-V116
-%patch0 -p0
+%patch 0 -p0
 
 # Make package relocatable
 for FILE in ExEf ExEfDSP.c ; do
